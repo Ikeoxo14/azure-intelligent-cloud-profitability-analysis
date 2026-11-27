@@ -1,5 +1,8 @@
 # Azure and Intelligent Cloud Profitability Analysis
 **Author: Ikechukwu Ralph Okoroafor**
+## Interactive Dashboard
+
+[View the live Azure dashboard in Power BI](https://app.powerbi.com/view?r=eyJrIjoiYWQyMWZmMWQtMzZmNS00NDg1LTg5ZTEtYWE1ZjZjY2I2ZDdiIiwidCI6ImY2YjZkZDViLWYwMmYtNDQxYS05OWEwLTE2MmFjNTA2MGJkMiIsImMiOjZ9)
 
 A finance portfolio project using Excel and Power BI to analyze historical profitability and model how revenue growth and costs affect operating income and margins.
 
